@@ -1,0 +1,14 @@
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\bin\Debug\net9.0\Jogo.exe
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\bin\Debug\net9.0\Jogo.deps.json
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\bin\Debug\net9.0\Jogo.runtimeconfig.json
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\bin\Debug\net9.0\Jogo.dll
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\bin\Debug\net9.0\Jogo.pdb
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.AssemblyInfoInputs.cache
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.AssemblyInfo.cs
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.csproj.CoreCompileInputs.cache
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.dll
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\refint\Jogo.dll
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.pdb
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\Jogo.genruntimeconfig.cache
+C:\Users\Barzotto\Desktop\JogoDaVelha\Jogo\obj\Debug\net9.0\ref\Jogo.dll
